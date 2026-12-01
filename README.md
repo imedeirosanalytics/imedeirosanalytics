@@ -38,7 +38,7 @@ Sou formada em Análise e Desenvolvimento de Sistemas e tenho experiência em op
 
 `Power BI` `Power Query` `DAX` `Excel`
 
-**Contexto:** acompanhar faturamento, margem e evolução das vendas em um só painel, sem retrabalho manual.
+**Contexto:** uma distribuidora B2B de produtos de escritório e tecnologia (base fictícia, com 1.000 vendas para 12 clientes corporativos em 2025) precisava acompanhar faturamento e margem em um só painel, entender quanto os descontos reduziam o lucro e o quanto a receita dependia de poucos clientes.
 
 **O que construí:** um relatório com tratamento dos dados em Power Query, medidas em DAX e caminho da base parametrizado, para que a atualização seja feita com um clique. O projeto também está salvo no formato PBIP, o que permite versionar o relatório no Git.
 
@@ -51,6 +51,8 @@ Sou formada em Análise e Desenvolvimento de Sistemas e tenho experiência em op
 * **Análise e visualização:** Power BI (Power Query, DAX), Python (pandas, Plotly, Streamlit), Excel
 * **Base técnica:** Git e GitHub, HTML, lógica de programação
 * **Em desenvolvimento:** SQL e modelos de machine learning
+
+\---
 
 ### Áreas de conhecimento
 
